@@ -12,7 +12,7 @@ Apply them by moving the folder of the patch you want to ```sdmc:/kaihen/exefs_p
 
 * ```NieR60fps``` - Unlocks NieR Automata's framerate to run at 60fps. doesnt always reach it in my testing.
 
-* ```NieRDocked900p``` - Sets Docked resolution to 1600x900
+* ```NieRDocked900p``` - Sets Docked resolution to 1600x900 (default is 1080p docked)
 
 ## Persona 5 Royal (v1.0.2)
 
@@ -21,3 +21,5 @@ Apply them by moving the folder of the patch you want to ```sdmc:/kaihen/exefs_p
 * ```P5R1080p``` - Sets resolution to 1920x1080 in both handheld/docked 
 
 * ```P5RFastBoot``` - Skips startup logos, warning message, and online prompt. just goes straight into intro movie
+
+* ```P5RNoCrowd``` - Removes the crowd NPCs so you can get better framerate in crowded areas
