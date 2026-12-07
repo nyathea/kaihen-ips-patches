@@ -18,6 +18,6 @@ Apply them by moving the folder of the patch you want to ```sdmc:/kaihen/exefs_p
 
 * ```P5R60fps``` - Unlocks framerate to 60fps instead of 30
 
-* ```P5R1080p``` - Sets Docked resolution to 1920x1080
+* ```P5R1080p``` - Sets resolution to 1920x1080 in both handheld/docked 
 
 * ```P5RFastBoot``` - Skips startup logos, warning message, and online prompt. just goes straight into intro movie
