@@ -23,3 +23,7 @@ Apply them by moving the folder of the patch you want to ```sdmc:/kaihen/exefs_p
 * ```P5RFastBoot``` - Skips startup logos, warning message, and online prompt. just goes straight into intro movie
 
 * ```P5RNoCrowd``` - Removes the crowd NPCs so you can get better framerate in crowded areas
+
+## Internet Browser
+
+* ```browser-nagbypass``` - Bypasses the "This feature is not available" nag. allowing you to open the webkit browser again.
